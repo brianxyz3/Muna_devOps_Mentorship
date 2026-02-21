@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 #########################################################
 # Script Name: auth_script.sh
-# Description: This script is a dummy authentication flow script, that excutes user sign up and sign in without persisting the data permanently>
+# Description: This script is a system user generating script>
 # Author: Chima Brian
 # Date: 2026-2-20
 # Version: 1.0
